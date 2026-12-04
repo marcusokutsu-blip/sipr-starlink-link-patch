@@ -41,3 +41,5 @@ Mode 0 is the host baseline. Mode 1 is shape boost without the ceiling ledger. M
 MIT. Copyright (c) 2026 Marcus Scott Okutsu.
 
 House rules. Given first. Constitutive second. Open named. No fifth face. Software only.
+
+Author: Marcus Scott Okutsu · Independent researcher · Fresno, California
